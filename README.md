@@ -142,7 +142,7 @@ I'm always excited to collaborate on interesting projects or discuss tech! Feel 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-arshad-942b9128b/)
 [![Email](https://img.shields.io/badge/Email-Reach_Out-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamzakhan68485537@gmail.com)
 
-### ⭐️ From [Hamza Arshad](https://github.com/hamza-arshad)
+### ⭐️ From [Hamza Arshad](https://github.com/hamza5537)
 
 <img src="https://komarev.com/ghpvc/?username=hamza5537&color=6366f1&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
 
